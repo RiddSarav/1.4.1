@@ -15,7 +15,7 @@ import java.util.Scanner;
 public class EscapeRoom
 {
   /* TO-DO: Process game commands from user input:
-      jump over 1 space: player cannot jump over walls
+      jump over 1 space: player cannot jump over walls [done]
       help: display all possible commands
       end: reach the far right wall, score increase, game ends, if game ends without reaching far right wall, penalty
       replay: shows number of player steps and resets the board, player or another player can play the same board
@@ -77,6 +77,20 @@ public class EscapeRoom
         py = m;
       }
 
+     else if (input.equals("jump")|| (input.equals("jr"))){
+        px = 2*m;
+      }
+
+      
+      else if (input.equals("jumpleft")|| (input.equals("jl"))){
+        px = -2*m;
+      }
+      else if (input.equals("jumpup")|| (input.equals("ju"))){
+        py = -2*m;
+      }
+      else if (input.equals("jumpdown")|| (input.equals("jd"))){
+        py = 2*m;
+      }
       if (px != 0 || py != 0)
       {
         int moveScore = game.movePlayer(px, py);
