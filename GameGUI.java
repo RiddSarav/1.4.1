@@ -250,11 +250,11 @@ public class GameGUI extends JComponent
         {
           r.setSize(0,0);
           System.out.println("TRAP IS SPRUNG!");
-          return trapVal;
+          return -trapVal;
         }
       }
     }
-    // no trap here, penalty
+    // no trap here, changed to 0 because was initially a penalty
     System.out.println("THERE IS NO TRAP HERE TO SPRING");
     return -trapVal;
   }

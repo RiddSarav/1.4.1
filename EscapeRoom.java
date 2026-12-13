@@ -106,6 +106,9 @@ public class EscapeRoom
         if (moveScore == 0)
         {
           score++;
+          if (game.isTrap(0,0)){
+            score+=game.springTrap(0,0);
+          }
         }
         else
         {
