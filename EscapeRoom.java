@@ -76,7 +76,6 @@ public class EscapeRoom
       {
         py = m;
       }
-
      else if (input.equals("jump")|| (input.equals("jr"))){
         px = 2*m;
       }
@@ -100,6 +99,19 @@ public class EscapeRoom
         System.out.println("steps=" + game.getSteps());
         score+=game.replay();
       }
+      else if (input.equals("help")|| (input.equals("?"))){
+  
+        System.out.println("Commands:");
+        System.out.println("right, left, up, down all move you one space in that direction. This gives you a point for avoiding the trap. ");
+        System.out.println("jump [defaults right] (or jr) moves you 2 to the right, jumpleft (or jl) moves you 2 to the left, jumpup (or ju) moves you 2 to the up, jumpdown (or jd) moves you 2 to the down direction. This gives you 2 points for avoiding the trap.");
+        System.out.println("p or pickup, picks up a coin which gives you 10 points.");
+        System.out.println("springing a trap (laid about at random squares) will loses 5 points.");
+        System.out.println("Making an illegal move (hitting a wall, going off the grid, etc.) will cost you 5 points.");
+        System.out.println("Getting to the end is 10 points.");
+        System.out.println("replay will show steps and restart the board");
+        System.out.println("q or quit will end the game");
+      }
+
       if (px != 0 || py != 0)
       {
         int moveScore = game.movePlayer(px, py);
