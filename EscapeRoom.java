@@ -91,6 +91,15 @@ public class EscapeRoom
       else if (input.equals("jumpdown")|| (input.equals("jd"))){
         py = 2*m;
       }
+      else if (input.equals("quit")|| (input.equals("q"))){
+        play=false;
+        break;
+        
+      }
+      else if (input.equals("replay")){
+        System.out.println("steps=" + game.getSteps());
+        score+=game.replay();
+      }
       if (px != 0 || py != 0)
       {
         int moveScore = game.movePlayer(px, py);
